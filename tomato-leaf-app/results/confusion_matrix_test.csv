@@ -1,0 +1,11 @@
+bacterial_spot,early_blight,healthy,late_blight,leaf_mold,mosaic_virus,septoria_spot,spotted_spider_mites,target_spot,yellow_leaf_curl
+4,0,0,2,1,0,0,0,0,3
+2,7,0,2,0,0,0,0,3,0
+0,0,7,0,1,0,2,1,2,0
+0,0,0,4,0,0,0,0,0,0
+0,1,0,1,7,2,0,0,0,1
+0,0,0,0,0,9,0,0,0,0
+1,0,0,0,0,2,3,0,2,0
+0,0,0,0,0,1,0,9,0,0
+0,0,0,0,0,0,0,0,9,0
+1,2,0,0,2,0,0,2,0,4

@@ -1,0 +1,75 @@
+{
+  "bacterial_spot": {
+    "precision": 0.6666666666666666,
+    "recall": 0.7368421052631579,
+    "f1-score": 0.7,
+    "support": 19.0
+  },
+  "early_blight": {
+    "precision": 0.5,
+    "recall": 0.5,
+    "f1-score": 0.5,
+    "support": 20.0
+  },
+  "healthy": {
+    "precision": 0.5714285714285714,
+    "recall": 0.5,
+    "f1-score": 0.5333333333333333,
+    "support": 16.0
+  },
+  "late_blight": {
+    "precision": 0.631578947368421,
+    "recall": 0.48,
+    "f1-score": 0.5454545454545454,
+    "support": 25.0
+  },
+  "leaf_mold": {
+    "precision": 0.7368421052631579,
+    "recall": 0.875,
+    "f1-score": 0.8,
+    "support": 16.0
+  },
+  "mosaic_virus": {
+    "precision": 0.8695652173913043,
+    "recall": 0.9523809523809523,
+    "f1-score": 0.9090909090909091,
+    "support": 21.0
+  },
+  "septoria_spot": {
+    "precision": 0.6470588235294118,
+    "recall": 0.5789473684210527,
+    "f1-score": 0.6111111111111112,
+    "support": 19.0
+  },
+  "spotted_spider_mites": {
+    "precision": 0.5416666666666666,
+    "recall": 0.6190476190476191,
+    "f1-score": 0.5777777777777777,
+    "support": 21.0
+  },
+  "target_spot": {
+    "precision": 0.6071428571428571,
+    "recall": 0.6538461538461539,
+    "f1-score": 0.6296296296296297,
+    "support": 26.0
+  },
+  "yellow_leaf_curl": {
+    "precision": 0.5333333333333333,
+    "recall": 0.47058823529411764,
+    "f1-score": 0.5,
+    "support": 17.0
+  },
+  "accuracy": 0.635,
+  "macro avg": {
+    "precision": 0.6305283188790389,
+    "recall": 0.6366652434253054,
+    "f1-score": 0.6306397306397307,
+    "support": 200.0
+  },
+  "weighted avg": {
+    "precision": 0.6308541967130101,
+    "recall": 0.635,
+    "f1-score": 0.6298771043771044,
+    "support": 200.0
+  }
+}

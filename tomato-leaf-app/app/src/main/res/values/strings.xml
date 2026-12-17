@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Daun Tomat</string>
+    <string name="title">Deteksi Penyakit Daun Tomat</string>
+    <string name="gallery">Galeri</string>
+    <string name="camera">Kamera</string>
+    <string name="photo_desc">Foto daun tomat</string>
+</resources>

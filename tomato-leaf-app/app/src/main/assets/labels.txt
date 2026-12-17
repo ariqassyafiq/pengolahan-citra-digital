@@ -1,0 +1,10 @@
+bacterial_spot
+early_blight
+healthy
+late_blight
+leaf_mold
+mosaic_virus
+septoria_spot
+spotted_spider_mites
+target_spot
+yellow_leaf_curl
